@@ -1,0 +1,6 @@
+year,institution_type,cine_female_count,cine_male_count,sti_female_count,sti_male_count,source_id,cine_source_query,sti_source_query
+2023,Universities,89527,98299,18029,34403,BR_CENSUS_2023,31,29
+2023,University centers,32517,30961,5333,9515,BR_CENSUS_2023,31,29
+2023,Colleges,37089,40955,5513,10769,BR_CENSUS_2023,31,29
+2023,Federal Institutes,9844,16359,3914,9189,BR_CENSUS_2023,31,29
+2023,CEFETs,364,826,289,749,BR_CENSUS_2023,31,29

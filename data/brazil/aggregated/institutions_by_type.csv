@@ -1,0 +1,6 @@
+year,institution_type_code,institution_type,institution_count,source_id,source_query
+2023,1,Universities,205,BR_CENSUS_2023,07
+2023,2,University centers,393,BR_CENSUS_2023,07
+2023,3,Colleges,1941,BR_CENSUS_2023,07
+2023,4,Federal Institutes,39,BR_CENSUS_2023,07
+2023,5,CEFETs,2,BR_CENSUS_2023,07

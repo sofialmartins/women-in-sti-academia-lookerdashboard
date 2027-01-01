@@ -1,0 +1,11 @@
+year,scope,category,female_count,male_count,source_id
+2023,all_fields,Universities,89527,98299,BR_CENSUS_2023
+2023,all_fields,University centers,32517,30961,BR_CENSUS_2023
+2023,all_fields,Colleges,37089,40955,BR_CENSUS_2023
+2023,all_fields,Federal Institutes,9844,16359,BR_CENSUS_2023
+2023,all_fields,CEFETs,364,826,BR_CENSUS_2023
+2023,selected_sti_fields,Universities,18029,34403,BR_CENSUS_2023
+2023,selected_sti_fields,University centers,5333,9515,BR_CENSUS_2023
+2023,selected_sti_fields,Colleges,5513,10769,BR_CENSUS_2023
+2023,selected_sti_fields,Federal Institutes,3914,9189,BR_CENSUS_2023
+2023,selected_sti_fields,CEFETs,289,749,BR_CENSUS_2023

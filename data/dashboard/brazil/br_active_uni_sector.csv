@@ -1,0 +1,5 @@
+year,sector,sex,professor_count,source_id,source_query
+2023,Private sector,Female,26948,BR_CENSUS_2023,15
+2023,Private sector,Male,26946,BR_CENSUS_2023,15
+2023,Public sector,Female,66259,BR_CENSUS_2023,15
+2023,Public sector,Male,75243,BR_CENSUS_2023,15

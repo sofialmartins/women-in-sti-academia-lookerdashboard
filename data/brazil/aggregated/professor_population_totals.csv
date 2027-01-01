@@ -1,0 +1,7 @@
+year,population,professor_count,source_id,source_query
+2023,all_recorded_professors,382116,BR_CENSUS_2023,01
+2023,active_professors_all_institutions,368290,BR_CENSUS_2023,03
+2023,active_university_professors,195396,BR_CENSUS_2023,10
+2023,active_cine_identifiable_professors_all_institutions,356741,BR_CENSUS_2023,30
+2023,active_course_linked_university_professors,187826,BR_CENSUS_2023,20
+2023,active_sti_university_professors,52432,BR_CENSUS_2023,17

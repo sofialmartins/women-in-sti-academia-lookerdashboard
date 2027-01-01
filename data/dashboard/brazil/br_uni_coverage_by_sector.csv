@@ -1,0 +1,3 @@
+year,sector,active_count,course_linked_count,source_id,active_source_query,course_linked_source_query
+2023,Private sector,53894,52419,BR_CENSUS_2023,15,21
+2023,Public sector,141502,135407,BR_CENSUS_2023,15,21

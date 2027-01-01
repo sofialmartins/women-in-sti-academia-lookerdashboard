@@ -1,0 +1,11 @@
+year,institution_type_code,institution_type,sex,professor_count,source_id,source_query
+2023,1,Universities,Female,93207,BR_CENSUS_2023,06
+2023,1,Universities,Male,102189,BR_CENSUS_2023,06
+2023,2,University centers,Female,33300,BR_CENSUS_2023,06
+2023,2,University centers,Male,31683,BR_CENSUS_2023,06
+2023,3,Colleges,Female,37914,BR_CENSUS_2023,06
+2023,3,Colleges,Male,41876,BR_CENSUS_2023,06
+2023,4,Federal Institutes,Female,10094,BR_CENSUS_2023,06
+2023,4,Federal Institutes,Male,16646,BR_CENSUS_2023,06
+2023,5,CEFETs,Female,443,BR_CENSUS_2023,06
+2023,5,CEFETs,Male,938,BR_CENSUS_2023,06
