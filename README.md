@@ -99,6 +99,10 @@ A private repository is not a substitute for release authorization.
 
 ChatGPT (OpenAI) assisted with spreadsheet organization, scripting, data consistency checks, Looker Studio configuration guidance and documentation. Research design, data selection, interpretation, methodological decisions, final validation and publication responsibility remain with the author.
 
+## Related Repository
+
+This dashboard is a companion project to [Women in STI Academia](https://github.com/sofialmartins/women-in-sti-academia), the main research repository containing the underlying data, analytical procedures, methodological documentation and research code.
+
 ## Author
 
 **Sofia Lopes Martins** — Master's research in Political Science, Department of Political Science (DCP/FFLCH), University of São Paulo (USP), Brazil.
